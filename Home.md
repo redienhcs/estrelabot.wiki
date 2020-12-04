@@ -1,0 +1,1 @@
+Ferramenta de Chatbot criada pra auxiliar na difusão de informações. Atualmente possui informações sobre a Prefeitura de Estrela.
